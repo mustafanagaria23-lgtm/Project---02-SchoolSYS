@@ -1,0 +1,547 @@
+:root {
+  --blue: #2563eb;
+  --light-bg: #f1f5f9;
+  --white: #ffffff;
+  --text: #111827;
+}
+
+/* DARK MODE */
+.dark {
+  --light-bg: #020617;   /* deeper black */
+  --white: #0f172a;      /* main panel */
+  --text: #f1f5f9;       /* brighter text */
+}
+
+.dark .card {
+  box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.dark th {
+  background: #334155;
+}
+
+body {
+  margin: 0;
+  font-family: Arial;
+  display: flex;
+  min-height: 100vh;
+  background: var(--light-bg);
+  color: var(--text);
+}
+h1, h2, h3, h4, h5, p, span, td, th, li {
+  color: var(--text);
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Student Card */
+.student-card {
+  background: var(--light-bg);
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  border-left: 5px solid var(--blue);
+}
+
+/* Hover effect */
+.student-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Name */
+.student-card h4 {
+  margin: 0;
+  font-size: 16px;
+  color: var(--text);
+}
+
+/* Class tag */
+.student-card span {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  background: #2563eb;
+  color: white;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* DARK MODE */
+.dark .student-card {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+.dark .student-card span {
+  background: #3b82f6;
+}
+
+.student-card {
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+/* BOYS → BLUE */
+.student-card.boy {
+  background: #dbeafe;
+  border-left: 6px solid #2563eb;
+}
+
+/* GIRLS → PINK */
+.student-card.girl {
+  background: #fce7f3;
+  border-left: 6px solid #ec4899;
+}
+
+/* DARK MODE */
+.dark .student-card.boy {
+  background: #1e3a8a;
+  color: #e5e7eb;
+}
+
+.dark .student-card.girl {
+  background: #831843;
+  color: #e5e7eb;
+}
+
+.attendance-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Attendance Card */
+.att-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  position: relative;
+}
+
+.att-buttons {
+  position: relative;
+  z-index: 5;
+}
+
+/* BOY */
+.att-card.boy {
+  background: #dbeafe;
+  border-left: 6px solid #2563eb;
+}
+
+/* GIRL */
+.att-card.girl {
+  background: #fce7f3;
+  border-left: 6px solid #ec4899;
+}
+
+/* Name */
+.att-name {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* Class badge */
+.att-class {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.att-buttons button {
+  padding: 8px 14px;
+  margin-left: 5px;
+  border-radius: 8px;
+  font-size: 13px;
+  transition: 0.2s;
+  pointer-events: auto;
+}
+
+.att-buttons button:hover {
+  transform: scale(1.05);
+}
+
+/* Present */
+.present-btn,
+.absent-btn {
+  padding: 10px 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.present-btn {
+  background: #16a34a;
+  color: white;
+}
+
+.absent-btn {
+  background: #dc2626;
+  color: white;
+}
+
+/* DARK MODE (STRONG COLORS) */
+.dark .present-btn {
+  background: #22c55e;
+  box-shadow: 0 0 10px rgba(34,197,94,0.6);
+}
+
+.dark .absent-btn {
+  background: #ef4444;
+  box-shadow: 0 0 10px rgba(239,68,68,0.6);
+}
+
+/* CLICK EFFECT */
+.present-btn:active,
+.absent-btn:active {
+  transform: scale(0.95);
+}
+
+/* DARK MODE */
+.dark .att-card.boy {
+  background: #1e40af;   /* brighter blue */
+  border-left: 6px solid #60a5fa;
+  color: white;
+}
+
+.dark .att-card.girl {
+  background: #9d174d;   /* brighter pink */
+  border-left: 6px solid #f472b6;
+  color: white;
+}
+
+.dark .att-class {
+  background: rgba(255,255,255,0.1);
+}
+
+/* Section box */
+.class-section {
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: 15px;
+  background: var(--light-bg);
+}
+
+/* Title */
+.class-title {
+  margin-bottom: 10px;
+  color: var(--blue);
+  border-left: 5px solid var(--blue);
+  padding-left: 10px;
+}
+
+/* DARK MODE */
+.dark .class-section {
+  background: #1e293b;
+}
+
+.dark .class-title {
+  color: #60a5fa;
+}
+
+.dark .sidebar {
+  background: linear-gradient(180deg, #1e3a8a, #020617);
+}
+
+.dark .sidebar a {
+  color: #e5e7eb;
+}
+
+/* SIDEBAR */
+
+.sidebar a {
+  color: white;
+}
+
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  position: fixed;   /* 👈 KEY CHANGE */
+  top: 0;
+  left: 0;
+
+  padding: 20px;
+  color: white;
+  background: linear-gradient(180deg, #60a5fa, #2563eb, #1e3a8a);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar .nav {
+  padding: 12px;
+  margin: 6px 0;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.sidebar .nav:hover {
+  background: rgba(255,255,255,0.2);
+  transform: translateX(5px);
+}
+
+/* ACTIVE BUTTON */
+.sidebar .nav.active {
+  background: white;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+/* MAIN */
+.main {
+  margin-left: 270px;  /* same as sidebar width */
+  padding: 20px;
+  flex: 1;
+  background: var(--white);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+}
+
+.present-btn,
+.absent-btn {
+  padding: 10px 16px;
+  font-size: 14px;
+  border-radius: 8px;
+  margin: 2px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Extra dashboard */
+.dashboard-extra {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.dash-box {
+  background: var(--light-bg);
+  color: var(--text);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+/* DARK MODE AUTO WORKS because of variables */
+.dark .dash-box {
+  background: var(--white);
+}
+
+.dash-box h3 {
+  color: var(--text);
+}
+
+.dash-box ul {
+  padding-left: 18px;
+  color: var(--text);
+}
+
+.dash-box li {
+  margin-bottom: 5px;
+}
+
+.dash-box button {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+}
+
+.dark .dash-box {
+  background: #1e293b;
+}
+
+.dash-box p {
+  color: var(--text);
+}
+
+.dash-box {
+  flex: 1;
+  background: var(--light-bg);
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.dark .dash-box {
+  background: #1e293b;
+}
+
+/* Make them bigger on hover */
+.present-btn:hover,
+.absent-btn:hover {
+  transform: scale(1.08);
+}
+
+/* Colors */
+.present-btn {
+  background: #16a34a;
+  color: white;
+}
+
+.absent-btn {
+  background: #dc2626;
+  color: white;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+/* BASE CARD */
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 15px;
+  color: #111827;
+  font-weight: bold;
+  font-size: 18px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  color: var(--text);
+}
+
+/* DIFFERENT COLORS */
+.card:nth-child(1) {
+  background: #e0f2fe; /* light blue */
+}
+
+.card:nth-child(2) {
+  background: #dcfce7; /* light green */
+}
+
+.card:nth-child(3) {
+  background: #fee2e2; /* light red */
+}
+
+.toggle-btn {
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+  background: #e5e7eb;
+  color: #111827;
+}
+
+/* DARK MODE BUTTON STYLE */
+.dark .toggle-btn {
+  background: #1f2937;
+  color: #e5e7eb;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.toggle-btn:hover {
+  transform: scale(1.05);
+}
+
+/* DARK MODE */
+
+.dark .card:nth-child(1) {
+  background: #1e3a8a;
+}
+
+.dark .card:nth-child(2) {
+  background: #14532d;
+}
+
+.dark .card:nth-child(3) {
+  background: #7f1d1d;
+}
+
+
+/* FILTERS */
+.filters {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filters button {
+  background: #2563eb;
+  color: white;
+  border-radius: 20px;
+  padding: 6px 12px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: var(--white);
+}
+
+th, td {
+  padding: 10px;
+}
+
+th {
+  background: #dbeafe;
+}
+
+/* BUTTONS */
+button {
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.present-btn { background: green; color: white; }
+.absent-btn { background: red; color: white; }
+
+/* PAGES */
+.page.hidden {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .main {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>SchoolSys</h2>
+
+  <a href="#" class="nav active" onclick="showPage('dashboardPage', this)">Dashboard</a>
+  <a href="#" class="nav" onclick="showPage('studentsPage', this)">Students</a>
+  <a href="#" class="nav" onclick="showPage('attendancePage', this)">Attendance</a>
+  <a href="#" class="nav" onclick="showPage('reportsPage', this)">Reports</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+  <div class="topbar">
+    <h2 id="pageTitle">Dashboard</h2>
+    <button class="toggle-btn" onclick="toggleMode()">🌙 Dark</button>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="dashboardPage" class="page">
+    <div class="cards">
+  <div class="card">
+    Total
+    <span class="card-number" id="total">0</span>
+  </div>
+
+  <div class="card">
+    Present
+    <span class="card-number" id="present">0</span>
+  </div>
+
+  <div class="card">
+    Absent
+    <span class="card-number" id="absent">0</span>
+  </div>
+
+  <div class="card">
+    Attendance %
+    <span class="card-number" id="percentage">0%</span>
+  </div>
+</div>
+
+<!-- EXTRA SECTION -->
+<div class="dashboard-extra">
+
+  <div class="dash-box">
+    <h3>📌 Today Summary</h3>
+    <p>Total Students: <b id="total2"></b></p>
+    <p>Present: <b id="present2"></b></p>
+    <p>Absent: <b id="absent2"></b></p>
+  </div>
+
+  <div class="dash-box">
+    <h3>📊 Info</h3>
+    <p>This system helps manage daily attendance efficiently.</p>
+    <p>Use filters and class sections to organize students.</p>
+  </div>
+
+</div>
+<div class="dashboard-grid">
+
+  <!-- TOP PRESENT -->
+  <div class="dash-box">
+    <h3>🏆 Top Present Students</h3>
+    <ul id="topStudents"></ul>
+  </div>
+
+  <!-- ABSENT LIST -->
+  <div class="dash-box">
+    <h3>❌ Absent Students</h3>
+    <ul id="absentList"></ul>
+  </div>
+
+  <!-- CLASS SUMMARY -->
+  <div class="dash-box">
+    <h3>📊 Class Summary</h3>
+    <div id="classSummary"></div>
+  </div>
+
+  <!-- ACTIVITY -->
+  <div class="dash-box">
+    <h3>⚡ Activity</h3>
+    <ul>
+      <li>System loaded</li>
+      <li>Students initialized</li>
+      <li>Ready to mark attendance</li>
+    </ul>
+  </div>
+
+</div>
+  </div>
+
+  <!-- Students -->
+  <div id="studentsPage" class="page hidden">
+    <h3>Students List</h3>
+    <div id="studentList" class="student-grid"></div>
+  </div>
+
+  <!-- Attendance -->
+  <div id="attendancePage" class="page hidden">
+  <div class="attendance-grid" id="tableBody">
+
+    <div class="filters">
+      <button onclick="filterClass('all')">All</button>
+      <button onclick="filterClass('3')">Class 3</button>
+      <button onclick="filterClass('4')">Class 4</button>
+      <button onclick="filterClass('5')">Class 5</button>
+      <button onclick="filterClass('6')">Class 6</button>
+      <button onclick="filterClass('7')">Class 7</button>
+      <button onclick="filterClass('8')">Class 8</button>
+      <button onclick="filterClass('9')">Class 9</button>
+      <button onclick="filterClass('10')">Class 10</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Class</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+
+  </div>
+  </div>
+
+
+  <!-- Reports -->
+  <div id="reportsPage" class="page hidden">
+    <h2>Reports</h2>
+    <h3>📄 Attendance Report</h3>
+
+<p>
+The attendance management system is an essential tool designed to simplify and
+organize the process of recording and monitoring student attendance in a school environment.
+This system provides an efficient way for teachers and administrators to track the presence
+and absence of students on a daily basis.
+</p>
+
+<p>
+By using a structured dashboard, the system presents key information such as total students,
+number of present students, and absentees. These statistics help in making quick decisions
+and identifying attendance patterns over time.
+</p>
+
+<p>
+One of the major advantages of this system is its ability to categorize students based on
+their classes. This allows better organization and ensures that attendance is managed in a
+clear and systematic manner. Additionally, the use of filters and visual indicators improves
+user experience and reduces complexity.
+</p>
+
+<p>
+The system also supports modern design elements such as responsive layouts and dark mode,
+making it accessible and user-friendly across different devices. With further enhancements
+like data storage and reporting features, this system can be expanded into a complete school
+management solution.
+</p>
+
+<p>
+In conclusion, the attendance system improves efficiency, reduces manual errors, and provides
+a reliable way to maintain accurate attendance records, making it a valuable tool for any
+educational institution.
+</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
